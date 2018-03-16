@@ -1,0 +1,1 @@
+Welcome to the blank_space_Project wiki! This is a guide for the history of this project, and will contain details on the various builds, as well as a basic user manual. Thank you for visiting, hopefully you enjoy what you see!
